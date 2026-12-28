@@ -1,5 +1,21 @@
 # ESP32 光敏電阻與 LINE 通知
 
+
+## ⬇️ 展示與索引
+
+- **本 repo**：https://github.com/alexkung19-glitch/esp32-ldr-line-notify
+- **總覽與完整學習路徑**：https://github.com/alexkung19-glitch/esp8266-iot-coursework
+- 本 repo 無 Release、未啟用 GitHub Pages；以下方 sketch 索引表為展示入口。
+
+## 驗證狀態（誠實標示）
+
+| 項目 | 狀態 | 說明 |
+|---|---|---|
+| 課程 sketch | ⚠️ 課程作品、未重測 | 2024 年課程作業整理版，未逐支實機重新編譯/燒錄驗證 |
+| 帳密去敏 | ✅ 已檢查 | Wi-Fi 密碼、LINE token、Apps Script ID 已改佔位符，掃描未發現真實憑證 |
+| LINE Notify 功能 | ❌ 服務已終止 | LINE Notify 已於 2025-03-31 終止，相關 sketch 現在無法照原方式運作 |
+| 啟動檢查更新 | — 不適用 | 純 Arduino sketch，無可執行程式可檢查 GitHub Release |
+
 大學時期（2024 年）ESP8266 / ESP32 IoT 課程作業的一部分，依主題自總覽 repo 拆分整理。ESP32 版本的 LDR 光敏電阻系列：從 Serial/網頁讀值、遮擋偵測、NTP 時段判斷使用狀態，到 LINE 通知與 Sheets 上傳嘗試。
 
 > 所有 Wi-Fi 帳密、LINE Notify token、Google Apps Script ID 都已移除並改為佔位符，使用前請換成自己的設定，**不要把真實密碼或 token commit 進版控**。
